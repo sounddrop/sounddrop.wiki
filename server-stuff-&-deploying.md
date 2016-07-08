@@ -16,6 +16,6 @@ We use digital ocean for hosting. First step, give Duana/Tam your ssh keys, then
   * pat yourself on the back for a job well done
 
 #### Deploying
-* 
+* if you didn't change the database at all: `./deploy.sh` from your local machine (not from the server)
 
 
