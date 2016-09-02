@@ -1,3 +1,3 @@
-Welcome to the sounddrop wiki!
+Welcome to the sounddrop wiki! Below are some helpful pages:
 
-[[server stuff & deploying]]
+* [[server stuff & deploying]]
