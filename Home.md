@@ -1,3 +1,3 @@
 Welcome to the sounddrop wiki!
 
-[[Deployment]]
+[[server stuff & deploying]]
